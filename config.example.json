@@ -1,0 +1,38 @@
+{
+  "cliente": "Cliente Ejemplo",
+  "camara": {
+    "marca": "tplink",
+    "ip": "192.168.1.100",
+    "onvif_port": 80,
+    "onvif_user": "admin",
+    "onvif_pass": "CAMBIAR",
+    "rtsp_user": "admin",
+    "rtsp_pass": "CAMBIAR",
+    "rtsp_url": "rtsp://{rtsp_user}:{rtsp_pass}@{ip}:554/stream2",
+    "adjust_time": false
+  },
+  "deteccion": {
+    "tipo_evento": "persona",
+    "match_regla": "Name=\"IsPeople\"",
+    "match_estado": "Value=\"true\"",
+    "descripcion": "Persona detectada (TP-Link)"
+  },
+  "alerta": {
+    "zona": "Acceso Principal",
+    "ubicacion": "Cliente Ejemplo",
+    "numero": "+56900000000",
+    "geo": "https://maps.google.com",
+    "grupo_whatsapp": "Nombre exacto del grupo",
+    "stream_url": "https://cliente.quidatalab.cl"
+  },
+  "parametros": {
+    "cooldown": 30,
+    "clip_segundos": 10,
+    "descartar_audio": true
+  },
+  "audio": {
+    "salida": "jack",
+    "audios_jack": { "A1": "disuasion1.wav", "A2": "disuasion2.wav", "A3": "disuasion3.wav" },
+    "altavoz_ip": { "ip": "", "user": "", "pass": "", "audios": {} }
+  }
+}

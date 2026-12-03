@@ -1,0 +1,19 @@
+# --- Datos de cada cliente: NUNCA al repo (tienen claves) ---
+config.json
+config_*.json
+!config.example.json
+
+# --- Sesion de WhatsApp (quien la tenga, controla el numero) ---
+whatsapp_bot/baileys_auth*/
+whatsapp_bot/grupo_cache.json
+whatsapp_bot/estado_alarma.txt
+whatsapp_bot/node_modules/
+
+# --- Generados en la Pi ---
+stream/
+__pycache__/
+venv/
+*.pyc
+*.bak*
+*.log
+*.tar.gz
